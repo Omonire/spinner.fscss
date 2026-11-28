@@ -1,0 +1,27 @@
+/* spinner.fscss */
+/* Engineered by Omonire (github.com/omonire) */
+/* A tiny FSCSS spinner library. Import it, then call @spinner(...). */
+
+@keyframes spinner-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* @spinner creates a circular loading spinner.
+   sel    - the selector to style
+   size   - width and height
+   border - border thickness
+   color  - the moving top border color
+   track  - the faint ring color
+   speed  - how fast one turn takes */
+@define spinner(sel:.spinner, size:40px, border:4px, color:#2563eb, track:#e5e7eb, speed:.8s){`
+  @use(sel) {
+    width: @use(size);
+    height: @use(size);
+    border: @use(border) solid @use(track);
+    border-top-color: @use(color);
+    border-radius: 50%;
+    animation: spinner-turn @use(speed) linear infinite;
+  }
+`}
