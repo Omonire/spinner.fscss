@@ -1,0 +1,32 @@
+{
+  "name": "spinner.fscss",
+  "version": "1.0.0",
+  "description": "Tiny FSCSS spinner micro-library — shared loading helpers for FSCSS modules.",
+  "main": "spinner.fscss",
+  "style": "spinner.fscss",
+  "files": [
+    "spinner.fscss",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "fscss",
+    "fscss-library",
+    "fscss-module",
+    "fscss-micros",
+    "spinner",
+    "loading",
+    "css"
+  ],
+  "author": "Omonire",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Omonire/spinner.fscss.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Omonire/spinner.fscss/issues"
+  },
+  "homepage": "https://github.com/Omonire/spinner.fscss#readme",
+  "fscss_version": "^1.2.6"
+}
